@@ -1,0 +1,23 @@
+# Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+
+# Testing
+coverage/
+
+# Misc
+.DS_Store
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# Environment
+.env
+.env.local
+.env.*.local
